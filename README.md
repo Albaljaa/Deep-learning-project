@@ -1,4 +1,3 @@
-# Deep-learning-project:
 # Hyperparameter Tuning Framework for Optimizing CNN Architectures
 
 ## Project Overview
